@@ -34,7 +34,7 @@ services:
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:29092
 
   nifi:
-    image: apache/nifi:1.28.1
+    image: apache/nifi:2.6.0
     container_name: nifi
     ports:
       - "8443:8443"
